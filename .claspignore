@@ -1,0 +1,7 @@
+rootDir: gas
+rootDir/**/node_modules/**
+rootDir/.clasp.json
+rootDir/**/*.ts
+src/**
+tests/**
+dist/**

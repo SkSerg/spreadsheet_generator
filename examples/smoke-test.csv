@@ -1,0 +1,4 @@
+form_title,form_description,section_title,section_description,question_text,question_description,question_type,options,required
+El Forms Smoke Test,Generated during integration smoke test,Respondent Profile,Basic respondent metadata,What is your role?,Select the closest option,single,Manager;Developer;Designer,true
+El Forms Smoke Test,Generated during integration smoke test,Respondent Profile,Basic respondent metadata,Which tools do you use most often?,Select all that apply,multi,Google Forms;Sheets;Docs,false
+El Forms Smoke Test,Generated during integration smoke test,Workflow Feedback,Questions about the current process,How clear was the CSV workflow?,Choose one,single,Very clear;Acceptable;Confusing,true

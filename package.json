@@ -1,0 +1,58 @@
+{
+  "name": "el-forms",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Semi-automatic Google Forms generator from CSV",
+  "author": "El Forms Project",
+  "license": "UNLICENSED",
+  "homepage": "https://example.invalid/el-forms",
+  "type": "module",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "tsc --noEmit && electron-vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "pack": "npm run build && electron-builder --dir",
+    "dist:win": "npm run build && electron-builder --win portable",
+    "gas:status": "clasp status",
+    "gas:push": "clasp push",
+    "gas:deploy": "clasp deploy",
+    "gas:open": "clasp open",
+    "gas:logs": "clasp logs"
+  },
+  "build": {
+    "appId": "com.elforms.desktop",
+    "productName": "El Forms",
+    "copyright": "Copyright 2026 El Forms Project",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "${productName}-${version}-portable.${ext}"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "electron": "^35.1.4",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^3.1.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
